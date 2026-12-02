@@ -25,3 +25,50 @@
     }
   }
 }
+
+/* ---------- Proposta comercial (/proposta) ---------- */
+@media (min-width: 1024px) {
+  html.deck-snap {
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 4rem;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 0;
+  }
+  html,
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    background: #ffffff !important;
+  }
+  html.deck-snap {
+    scroll-snap-type: none;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .deck {
+    padding-top: 0 !important;
+  }
+  .slide {
+    min-height: 0 !important;
+    height: 210mm;
+    overflow: hidden;
+    padding-top: 10mm !important;
+    padding-bottom: 10mm !important;
+    break-after: page;
+    page-break-after: always;
+    break-inside: avoid;
+  }
+  .slide:last-child {
+    break-after: auto;
+    page-break-after: auto;
+  }
+  .print-zoom {
+    zoom: 0.78;
+  }
+}

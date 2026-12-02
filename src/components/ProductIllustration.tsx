@@ -118,7 +118,7 @@ export default function ProductIllustration({
   className?: string;
 }) {
   return (
-    <svg viewBox="0 0 320 200" role="img" aria-label={label} className={className} preserveAspectRatio="xMidYMid slice">
+    <svg viewBox="0 0 320 200" role={label ? 'img' : undefined} aria-label={label || undefined} aria-hidden={label ? undefined : true} className={className} preserveAspectRatio="xMidYMid slice">
       <Grid />
       {visual === 'pallet-wood' && (
         <>
