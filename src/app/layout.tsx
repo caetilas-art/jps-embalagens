@@ -6,6 +6,7 @@ import './globals.css';
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
+  style: ['normal', 'italic'],
   display: 'swap',
   variable: '--font-jakarta',
 });
